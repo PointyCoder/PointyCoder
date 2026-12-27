@@ -16,7 +16,7 @@ I enjoy exploring the intersection of engineering, code, design and storytelling
 | Project | Focus | Status |
 | --- | --- | --- |
 | Unholy Trinity: Soul of a Martyr | Game design, gameplay systems, and Godot prototyping | Prototype in development |
-| PandaStudy | Offline-first student planner and animated study companion | Phase 4.1 PDF reader tested |
+| PandaStudy | Offline-first student planner and animated study companion | Phase 4.2 local reader refinements tested |
 | Engineering projects | Practical applications, calculations, and experiments | Planned |
 
 ## Featured project: PandaStudy 🐼
@@ -31,7 +31,9 @@ A private, offline-first study planner designed to make academic organization fe
 - **Phase 2 — completed:** Subject workspaces, searchable notes and attachments, flashcards, local profiles, backup/restore and accessible controls.
 - **Phase 3 — completed:** Original Blender-made animated panda, calming garden mini-game, completion celebrations, reminders and calendar export.
 - **Phase 4.1 — completed:** Built-in PDF reader with page search, thumbnails, bookmarks, zoom/rotation, highlights, typed notes, pressure-aware freehand ink, eraser/undo, local offline persistence and backup/restore. Added preview/duplicate-checking local calendar import.
-- **Phase 4.2 — planned:** Direct PDF text boxes, simpler highlight removal, optional lightweight interface motion with reduced-motion controls, authorized learning-platform imports, secure accounts and sync, consent-based research measures, and a secure opt-in AI study companion.
+- **Phase 4.2 — completed:** Movable, editable PDF text boxes; direct highlight removal in Pan mode; adjustable hover/press motion and reduced-motion support; local CSV and calendar imports with preview and duplicate checks. Research Mode and Professor Panda remain fictional, disabled-by-default previews.
+- **Phase 4.3 — planned:** Personal Google Drive backup and restore, privacy-preserving cross-device sync, supported EduSphere access, and consent-based research foundations.
+- **Phase 4.4 — planned:** Optional Professor Panda AI tutor, PDF sidebar, standalone chat and secure personal or sponsored API access.
 
 ![PandaStudy's Sprout companion and de-stress garden with fictional demo data](showcase/pandastudy/garden.jpg)
 
@@ -49,12 +51,20 @@ A private, offline-first study planner designed to make academic organization fe
 
 The demo uses an illustrated practice handout, not real student records. Tested desktop, emulated tablet and phone viewports, offline writing and reload, reconnecting with annotations intact, backup restore and preservation of existing profile data and attachment bytes. Physical stylus testing and secure cloud sync remain future work.
 
+### Phase 4.2 — Reader refinements
+
+![PDF reader with movable typed text and synthetic study handout](showcase/pandastudy/phase42/reader.png)
+
+[Tablet view](showcase/pandastudy/phase42/tablet.png) · [Phone view](showcase/pandastudy/phase42/phone.png) · [Watch the 21-second silent reader demo](showcase/pandastudy/phase42/reader-demo.mp4)
+
+Verified desktop and emulated phone interactions, text-box dragging and local persistence after offline reload and reconnect, backup restoration, and preservation of earlier profile data, original PDF bytes and ink. Direct school integration, live cloud sync and real AI are not deployed; physical stylus testing is outstanding. The showcase uses an original synthetic practice document.
+
 **Status:** Local prototype; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Real phone testing, secure cross-device accounts and authorized school integration are future work. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 
 ## Development timeline
 
 - **December 2026:** Started organizing my software and engineering portfolio; developed an early Godot game prototype.
-- **December 27–28, 2026:** Built and tested PandaStudy Phases 1–3 and 4.1, preserving a local development history.
+- **December 27–28, 2026:** Built and tested PandaStudy Phases 1–3, 4.1 and 4.2, preserving a local development history.
 - **Next:** Improve study tools and document future projects; publish source code only after separate review.
 
 I use AI-assisted tools as learning and development partners, and aim to document my own decisions, testing, and lessons learned honestly.

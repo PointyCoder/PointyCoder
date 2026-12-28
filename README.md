@@ -17,7 +17,7 @@ I enjoy exploring the intersection of engineering, code, design and storytelling
 | --- | --- | --- |
 | Unholy Trinity: Soul of a Martyr | Game design, gameplay systems, and Godot prototyping | Prototype in development |
 | PandaStudy | Offline-first student planner and animated study companion | Phase 4.2 local reader refinements tested |
-| Jarya | Local-first savings and budgeting with a retro animated jar | Phase 1.3 integrated; Phase 1.4 in development |
+| Jarya | Local-first savings and budgeting with a retro animated jar | Phase 1.4 local prototype tested |
 | Engineering projects | Practical applications, calculations, and experiments | Planned |
 
 ## Featured project: PandaStudy 🐼
@@ -73,7 +73,7 @@ Jarya (jar + *barya*, Filipino for spare change) is a private, local-first savin
 - **Phase 1.2:** Spending categories and a purchase-affordability check with a separate upcoming-bills reserve.
 - **Retro Lab v0.1–v0.2 (separate animation track):** Original low-poly, pixelated 2.5D jar with draggable coins, flexible paper bills, bounded physics and opt-in collision sounds. The visual proof stayed isolated from the financial ledger while its motion and style were iterated.
 - **Phase 1.3 — integrated prototype:** The approved retro jar was brought into the existing dashboard without redesigning it. Jar interactions are decorative; successful savings events animate the jar without writing a second transaction. The previous version and both visual proofs were preserved.
-- **Phase 1.4 — in development:** Multiple savings targets, clearer spending and bill controls, and local backup/restore.
+- **Phase 1.4 — completed local milestone:** Multiple savings targets with explicit allocation, clearer expense categories and named upcoming bills, safe-to-spend calculations, and validated local JSON backup/restore with preview and rollback. Previous versions were retained.
 
 ### Two tracks, one application
 
@@ -82,6 +82,12 @@ Jarya (jar + *barya*, Filipino for spare change) is a private, local-first savin
 | [Jarya 1.2 dashboard](showcase/jarya/dashboard-v12.png) | [Retro Lab v0.2 visual proof](showcase/jarya/retro-lab-v02.png) |
 
 ![Jarya 1.3 integrated dashboard with empty demonstration ledger and retro savings jar](showcase/jarya/dashboard-v13.png)
+
+### Phase 1.4 — More practical budgeting
+
+![Jarya 1.4 with clearer savings goals, expenses and upcoming bills, using an empty demo ledger](showcase/jarya/dashboard-v14.png)
+
+In a fictional browser test, adding ₱1,000.25 of income, setting aside ₱250.10 for a second savings goal, and reserving ₱100.00 for an upcoming bill left ₱650.15 safe to spend. These values and goal progress survived reload. An actual JSON export was validated against the app's restore schema; duplicate IDs, non-integer amounts and invalid goal references were rejected. Restore/rollback was also exercised in an isolated simulated test harness; phone-width layout was checked at 320px. No real financial data was used.
 
 **Verification:** JavaScript syntax, synthetic legacy-ledger reload, integer-centavo financial operations, affordability and categories, display preferences, locked-down decorative event handling, simulated collision/audio controls and browser visual preview. Real-device touch testing, cross-device storage and any public release remain future work. The images are empty/synthetic demonstration profiles. The app and its source code remain private; this is a portfolio showcase only.
 

@@ -88,9 +88,15 @@ The first visit now offers an optional display name and username, offline access
 
 The guided calendar-file importer matches subjects and semesters, previews changes and cancellations, and preserves personal study plans. An optional device-local change list records pending edits and deletions; a fictional two-device exercise demonstrates conflict resolution and revision history. Desktop, phone- and tablet-sized browser tests covered migration, offline edits, calendar reimports, account isolation, quota failure and existing PDF tools. The sample content is invented. A separate feasibility exercise identified barriers to direct browser requests. **Live UC EduSphere integration was cancelled for Phase 4.3** after a private-link compatibility trial and consideration of calendar-only limitations. Optional manual calendar-file import remains available, explicitly a snapshot. Real Drive recovery and live cross-device synchronization are not verified or deployed.
 
-### Phase 4.3 — Revised completion plan
+### Phase 4.3 — Assignment workspace and school checks
 
-Instead of direct school integration, prioritize a faster, school-neutral assignment workspace, straightforward attachments, editable due dates and status, and user-configurable daily school-platform check reminders (plus due-soon and overdue alerts). Keep optional manual calendar import, improve the empty-calendar message, and finish verified personal Drive backup and recovery, safe synchronization and regression testing. These are **planned**, not yet implemented in this milestone. Research Mode remains fictional; Professor Panda AI remains Phase 4.4.
+Students can link assignments to annotated PDFs, images and subject notes, track small steps and set their own school-check reminders. Calendar and CSV imports are manual snapshots in Settings. The app never monitors messages or school accounts.
+
+![Assignment editor with a fictional slide review](showcase/pandastudy/phase43/study/assignment-1366.jpg)
+
+[Phone reminder settings](showcase/pandastudy/phase43/study/reminders-390.jpg) · [School check prompt](showcase/pandastudy/phase43/study/prompt-390.jpg) · [Silent walkthrough](showcase/pandastudy/phase43/study/study.mp4) · [Changelog](showcase/pandastudy/phase43/study/Changelog.md)
+
+Local backup recovery passed with fictional data. Drive recovery and conflict tests used simulated accounts. Live Drive recovery and cross-device sync remain unverified.
 
 **Status:** Local prototype; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Real phone testing and secure cross-device accounts remain future work. Live school synchronization is cancelled for this phase. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 

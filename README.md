@@ -16,7 +16,7 @@ I enjoy exploring the intersection of engineering, code, design and storytelling
 | Project | Focus | Status |
 | --- | --- | --- |
 | Unholy Trinity: Soul of a Martyr | Game design, gameplay systems, and Godot prototyping | Prototype in development |
-| PandaStudy | Offline-first student planner and animated study companion | Phase 4.2 local reader refinements tested |
+| PandaStudy | Offline-first student planner and animated study companion | Phase 4.3 local backups and recovery tested |
 | Jarya | Local-first savings and budgeting with a retro animated jar | Phase 1.4 local prototype tested |
 | Engineering projects | Practical applications, calculations, and experiments | Planned |
 
@@ -33,7 +33,7 @@ A private, offline-first study planner designed to make academic organization fe
 - **Phase 3 — completed:** Original Blender-made animated panda, calming garden mini-game, completion celebrations, reminders and calendar export.
 - **Phase 4.1 — completed:** Built-in PDF reader with page search, thumbnails, bookmarks, zoom/rotation, highlights, typed notes, pressure-aware freehand ink, eraser/undo, local offline persistence and backup/restore. Added preview/duplicate-checking local calendar import.
 - **Phase 4.2 — completed:** Movable, editable PDF text boxes; direct highlight removal in Pan mode; adjustable hover/press motion and reduced-motion support; local CSV and calendar imports with preview and duplicate checks. Research Mode and Professor Panda remain fictional, disabled-by-default previews.
-- **Phase 4.3 — planned:** Personal Google Drive backup and restore, privacy-preserving cross-device sync, supported EduSphere access, and consent-based research foundations.
+- **Phase 4.3 — local milestone tested:** Versioned backup and restore, portable exports, offline PDF bookmarks, course import previews, and fictional research consent controls. Google Drive adapter implemented with simulated tests; live OAuth, cross-device sync and authorized school integration remain pending.
 - **Phase 4.4 — planned:** Optional Professor Panda AI tutor, PDF sidebar, standalone chat and secure personal or sponsored API access.
 
 ![PandaStudy's Sprout companion and de-stress garden with fictional demo data](showcase/pandastudy/garden.jpg)
@@ -59,6 +59,14 @@ The demo uses an illustrated practice handout, not real student records. Tested 
 [Tablet view](showcase/pandastudy/phase42/tablet.png) · [Phone view](showcase/pandastudy/phase42/phone.png) · [Watch the 21-second silent reader demo](showcase/pandastudy/phase42/reader-demo.mp4)
 
 Verified desktop and emulated phone interactions, text-box dragging and local persistence after offline reload and reconnect, backup restoration, and preservation of earlier profile data, original PDF bytes and ink. Direct school integration, live cloud sync and real AI are not deployed; physical stylus testing is outstanding. The showcase uses an original synthetic practice document.
+
+### Phase 4.3 — Private backups and recovery
+
+![Storage and Sync settings displaying a verified local backup and disconnected Google Drive](showcase/pandastudy/phase43/storage.png)
+
+[Offline PDF bookmark](showcase/pandastudy/phase43/bookmark.png) · [Course import preview](showcase/pandastudy/phase43/course-preview.png) · [Fictional research preview](showcase/pandastudy/phase43/fictional-week.png) · [Watch the silent backup and recovery demo](showcase/pandastudy/phase43/backup-demo.mp4) · [Changelog](showcase/pandastudy/phase43/changelog.md)
+
+Tested the 4.2 upgrade, preservation of original PDF bytes and annotations, offline edits, corrupt-backup rejection, recovery in a separate profile, and simulated Drive errors. Google authorization is disabled pending OAuth setup and consent; no live cloud sync, school access or actual research collection is deployed. All showcase material uses fictional data.
 
 **Status:** Local prototype; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Real phone testing, secure cross-device accounts and authorized school integration are future work. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 
@@ -94,7 +102,7 @@ In a fictional browser test, adding ₱1,000.25 of income, setting aside ₱250.
 ## Development timeline
 
 - **December 2026:** Started organizing my software and engineering portfolio; developed an early Godot game prototype.
-- **December 27–28, 2026:** Built and tested PandaStudy Phases 1–3, 4.1 and 4.2, preserving a local development history.
+- **December 27–28, 2026:** Built and tested PandaStudy Phases 1–3, 4.1, 4.2 and 4.3, preserving a local development history.
 - **December 28, 2026:** Developed Jarya's dashboard and retro animation in separate versioned tracks, then integrated and tested the visual module.
 - **Next:** Improve study tools and document future projects; publish source code only after separate review.
 

@@ -16,7 +16,7 @@ I enjoy exploring the intersection of engineering, code, design and storytelling
 | Project | Focus | Status |
 | --- | --- | --- |
 | Unholy Trinity: Soul of a Martyr | Game design, gameplay systems, and Godot prototyping | Prototype in development |
-| PandaStudy | Offline-first student planner and animated study companion | Phase 4.3 local backup, onboarding and themes tested |
+| PandaStudy | Offline-first student planner and animated study companion | Phase 5.1 timetable and calendar verified locally |
 | Jarya | Local-first savings and budgeting with a retro animated jar | Phase 1.4 local prototype tested |
 | Engineering projects | Practical applications, calculations, and experiments | Planned |
 
@@ -34,7 +34,9 @@ A private, offline-first study planner designed to make academic organization fe
 - **Phase 4.1 — completed:** Built-in PDF reader with page search, thumbnails, bookmarks, zoom/rotation, highlights, typed notes, pressure-aware freehand ink, eraser/undo, local offline persistence and backup/restore. Added preview/duplicate-checking local calendar import.
 - **Phase 4.2 — completed:** Movable, editable PDF text boxes; direct highlight removal in Pan mode; adjustable hover/press motion and reduced-motion support; local CSV and calendar imports with preview and duplicate checks. Research Mode and Professor Panda remain fictional, disabled-by-default previews.
 - **Phase 4.3 — local milestone tested:** Versioned backup and restore, portable exports, offline PDF bookmarks, course import previews, and fictional research consent controls. Google Drive adapter implemented with simulated tests; live OAuth, cross-device sync and authorized school integration remain pending.
-- **Phase 4.4 — planned:** Optional Professor Panda AI tutor, PDF sidebar, standalone chat and secure personal or sponsored API access.
+- **Phase 4.4 — development checkpoint tested:** Optional Professor Panda tutor UI, PDF context and chat, secure opt-in local/sponsored provider adapters and simulated access controls. Live AI activation remains deferred.
+- **Phase 5 — local milestone tested:** Offline timetable scanning with editable review, semester classes and exceptions, subject matching, shared calendar and backup/restore.
+- **Phase 5.1 — local milestone tested:** Grouped repeated courses and distinct meeting locations, independent class-visibility filters, important-only agenda and optional Philippine holidays.
 
 ![PandaStudy's Sprout companion and de-stress garden with fictional demo data](showcase/pandastudy/garden.jpg)
 
@@ -98,6 +100,14 @@ Students can link assignments to annotated PDFs, images and subject notes, track
 
 Local backup recovery passed with fictional data. Drive recovery and conflict tests used simulated accounts. Live Drive recovery and cross-device sync remain unverified.
 
+### Phase 5 & 5.1 — Timetable and student-life calendar
+
+The local scanner reads plotted weekly timetable layouts, proposes one subject per course, and preserves individual class meetings, rooms and online status. Students review dates and uncertain readings before saving. A unified calendar organizes classes, assignments, quizzes, exams, study sessions and personal events. Calendar and Agenda remember separate class-visibility preferences, and optional Philippine holidays are informational, not automatic class cancellations.
+
+A fictional test saved and reloaded 10 subjects and 16 meetings. Desktop and emulated mobile layouts, offline persistence and backup/restore passed. Physical camera and device notification testing, live Drive recovery and live AI activation remain outstanding.
+
+[Phase 5 and 5.1 changelog](showcase/pandastudy/phase5/changelog.md)
+
 **Status:** Local prototype; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Real phone testing and secure cross-device accounts remain future work. Live school synchronization is cancelled for this phase. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 
 ## Featured project: Jarya 🪙
@@ -140,6 +150,7 @@ The existing layout and interactive jar remain intact. Antigravity implemented t
 
 - **December 2026:** Started organizing my software and engineering portfolio; developed an early Godot game prototype.
 - **December 27–28, 2026:** Built and tested PandaStudy Phases 1–3, 4.1, 4.2 and 4.3, preserving a local development history.
+- **December 29, 2026:** Completed local PandaStudy Phases 5 and 5.1 timetable/calendar milestones; started Phase 6 separately.
 - **December 28, 2026:** Developed Jarya's dashboard and retro animation in separate versioned tracks, then integrated and tested the visual module.
 - **Next:** Improve study tools and document future projects; publish source code only after separate review.
 

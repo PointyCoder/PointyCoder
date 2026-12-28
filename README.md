@@ -80,7 +80,15 @@ Tested the 4.2 upgrade, preservation of original PDF bytes and annotations, offl
 
 The first visit now offers an optional display name and username, offline access, local restore and a guided Google Drive connection. Cream remains the default; Dark and Jarya Neon are optional. Local profiles and previous data were preserved in desktop and emulated phone/tablet tests. Simulated recovery passed; real Drive backup/restore and automatic cross-device sync remain unverified. All demo data is fictional.
 
-**Status:** Local prototype; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Real phone testing, secure cross-device accounts and authorized school integration are future work. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
+### Phase 4.3 — EduSphere calendar review and offline changes
+
+![Guided EduSphere calendar-file import using fictional sample data](showcase/pandastudy/phase43/calendar/calendar.png)
+
+[Mobile calendar change review](showcase/pandastudy/phase43/calendar/changes-phone.png) · [Two-device conflict practice](showcase/pandastudy/phase43/calendar/conflict-practice.png) · [Mobile version history](showcase/pandastudy/phase43/calendar/history-phone.png) · [Watch the silent calendar and conflict practice demo](showcase/pandastudy/phase43/calendar/calendar-practice.mp4) · [Changelog](showcase/pandastudy/phase43/calendar/changelog.md)
+
+The guided calendar-file importer matches subjects and semesters, previews changes and cancellations, and preserves personal study plans. An optional device-local change list records pending edits and deletions; a fictional two-device exercise demonstrates conflict resolution and revision history. Desktop, phone- and tablet-sized browser tests covered migration, offline edits, calendar reimports, account isolation, quota failure and existing PDF tools. The sample content is invented. A separate feasibility exercise identified barriers to direct browser requests; actual private-feed automatic refresh, real Drive recovery and live cross-device synchronization are not verified or deployed.
+
+**Status:** Local prototype; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Real phone testing, secure cross-device accounts and live authorized school synchronization are future work. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 
 ## Featured project: Jarya 🪙
 

@@ -16,7 +16,7 @@ I enjoy exploring the intersection of engineering, code, design and storytelling
 | Project | Focus | Status |
 | --- | --- | --- |
 | Unholy Trinity: Soul of a Martyr | Game design, gameplay systems, and Godot prototyping | Prototype in development |
-| PandaStudy | Offline-first student planner and animated study companion | Phase 4.3 local backups and recovery tested |
+| PandaStudy | Offline-first student planner and animated study companion | Phase 4.3 local backup, onboarding and themes tested |
 | Jarya | Local-first savings and budgeting with a retro animated jar | Phase 1.4 local prototype tested |
 | Engineering projects | Practical applications, calculations, and experiments | Planned |
 
@@ -66,7 +66,19 @@ Verified desktop and emulated phone interactions, text-box dragging and local pe
 
 [Offline PDF bookmark](showcase/pandastudy/phase43/bookmark.png) · [Course import preview](showcase/pandastudy/phase43/course-preview.png) · [Fictional research preview](showcase/pandastudy/phase43/fictional-week.png) · [Watch the silent backup and recovery demo](showcase/pandastudy/phase43/backup-demo.mp4) · [Changelog](showcase/pandastudy/phase43/changelog.md)
 
-Tested the 4.2 upgrade, preservation of original PDF bytes and annotations, offline edits, corrupt-backup rejection, recovery in a separate profile, and simulated Drive errors. Google authorization is disabled pending OAuth setup and consent; no live cloud sync, school access or actual research collection is deployed. All showcase material uses fictional data.
+Tested the 4.2 upgrade, preservation of original PDF bytes and annotations, offline edits, corrupt-backup rejection, recovery in a separate profile, and simulated Drive errors. The initial milestone ran without Google authorization. A private, one-account OAuth test configuration is now enabled locally; live backup and restore verification are outstanding. No automatic cloud sync, school access or actual research collection is deployed. All showcase material uses fictional data.
+
+### Phase 4.3 — Welcome and appearance update
+
+![PandaStudy welcome screen with optional local profile and Google Drive connection](showcase/pandastudy/phase43/onboarding/welcome.png)
+
+| Dark | Jarya Neon |
+| --- | --- |
+| ![Dark theme with fictional demonstration data](showcase/pandastudy/phase43/onboarding/dark.png) | ![Jarya Neon theme with fictional demonstration data](showcase/pandastudy/phase43/onboarding/jarya-neon.png) |
+
+[Mobile welcome](showcase/pandastudy/phase43/onboarding/welcome-phone.png) · [Mobile Sprout garden](showcase/pandastudy/phase43/onboarding/garden-phone.png) · [Watch the silent welcome and theme demo](showcase/pandastudy/phase43/onboarding/welcome-demo.mp4) · [Changelog](showcase/pandastudy/phase43/onboarding/changelog.md)
+
+The first visit now offers an optional display name and username, offline access, local restore and a guided Google Drive connection. Cream remains the default; Dark and Jarya Neon are optional. Local profiles and previous data were preserved in desktop and emulated phone/tablet tests. Simulated recovery passed; real Drive backup/restore and automatic cross-device sync remain unverified. All demo data is fictional.
 
 **Status:** Local prototype; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Real phone testing, secure cross-device accounts and authorized school integration are future work. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 

@@ -17,6 +17,7 @@ I enjoy exploring the intersection of engineering, code, design and storytelling
 | --- | --- | --- |
 | Unholy Trinity: Soul of a Martyr | Game design, gameplay systems, and Godot prototyping | Prototype in development |
 | PandaStudy | Offline-first student planner and animated study companion | Phase 4.2 local reader refinements tested |
+| Jarya | Local-first savings and budgeting with a retro animated jar | Phase 1.3 integrated; Phase 1.4 in development |
 | Engineering projects | Practical applications, calculations, and experiments | Planned |
 
 ## Featured project: PandaStudy 🐼
@@ -61,10 +62,34 @@ Verified desktop and emulated phone interactions, text-box dragging and local pe
 
 **Status:** Local prototype; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Real phone testing, secure cross-device accounts and authorized school integration are future work. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 
+## Featured project: Jarya 🪙
+
+Jarya (jar + *barya*, Filipino for spare change) is a private, local-first savings and budgeting prototype. A simple dashboard makes transactions and savings visible, while an original interactive money jar makes progress tangible.
+
+### Development phases
+
+- **Prototype / Phase 1:** Local income and expense ledger, integer-centavo arithmetic, one editable savings goal, and an offline-first concept.
+- **Phase 1.1:** Arcade and warm themes, a 2D interactive jar, compact/expanded sizing, and adjustable desktop placement.
+- **Phase 1.2:** Spending categories and a purchase-affordability check with a separate upcoming-bills reserve.
+- **Retro Lab v0.1–v0.2 (separate animation track):** Original low-poly, pixelated 2.5D jar with draggable coins, flexible paper bills, bounded physics and opt-in collision sounds. The visual proof stayed isolated from the financial ledger while its motion and style were iterated.
+- **Phase 1.3 — integrated prototype:** The approved retro jar was brought into the existing dashboard without redesigning it. Jar interactions are decorative; successful savings events animate the jar without writing a second transaction. The previous version and both visual proofs were preserved.
+- **Phase 1.4 — in development:** Multiple savings targets, clearer spending and bill controls, and local backup/restore.
+
+### Two tracks, one application
+
+| Main financial interface | Isolated animation experiment |
+| --- | --- |
+| [Jarya 1.2 dashboard](showcase/jarya/dashboard-v12.png) | [Retro Lab v0.2 visual proof](showcase/jarya/retro-lab-v02.png) |
+
+![Jarya 1.3 integrated dashboard with empty demonstration ledger and retro savings jar](showcase/jarya/dashboard-v13.png)
+
+**Verification:** JavaScript syntax, synthetic legacy-ledger reload, integer-centavo financial operations, affordability and categories, display preferences, locked-down decorative event handling, simulated collision/audio controls and browser visual preview. Real-device touch testing, cross-device storage and any public release remain future work. The images are empty/synthetic demonstration profiles. The app and its source code remain private; this is a portfolio showcase only.
+
 ## Development timeline
 
 - **December 2026:** Started organizing my software and engineering portfolio; developed an early Godot game prototype.
 - **December 27–28, 2026:** Built and tested PandaStudy Phases 1–3, 4.1 and 4.2, preserving a local development history.
+- **December 28, 2026:** Developed Jarya's dashboard and retro animation in separate versioned tracks, then integrated and tested the visual module.
 - **Next:** Improve study tools and document future projects; publish source code only after separate review.
 
 I use AI-assisted tools as learning and development partners, and aim to document my own decisions, testing, and lessons learned honestly.

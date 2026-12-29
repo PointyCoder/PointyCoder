@@ -16,7 +16,7 @@ I enjoy exploring the intersection of engineering, code, design and storytelling
 | Project | Focus | Status |
 | --- | --- | --- |
 | Unholy Trinity: Soul of a Martyr | Game design, gameplay systems, and Godot prototyping | Prototype in development |
-| PandaStudy | Offline-first student planner and animated study companion | Phase 6.2 tested locally; private beta preparation |
+| PandaStudy | Offline-first student planner and animated study companion | Phase 6.2 private owner beta deployed; device testing pending |
 | Jarya | Local-first savings and budgeting with a retro animated jar | Phase 1.4 local prototype tested |
 | Engineering projects | Practical applications, calculations, and experiments | Planned |
 
@@ -40,7 +40,7 @@ A private, offline-first study planner designed to make academic organization fe
 
 - **Phase 6 — local milestone tested:** Optional personalized Study Coach with conflict-free study plans, review priorities, progress tracking, multi-select calendar filters and supported Philippine local holidays.
 - **Phase 6.1 — local milestone tested:** Mobile-first flashcard decks, animated review cards, swipe and button controls, and review-again scheduling, with a simplified Study Coach and theme-aware card faces.
-- **Phase 6.2 — local milestone tested:** Reviewable flashcard imports from notes, pasted Q&A, CSV and compatible text-based documents, with offline import, duplicate checks and new or existing decks. A separate invite-only beta release candidate is prepared.
+- **Phase 6.2 — local milestone tested:** Reviewable flashcard imports from notes, pasted Q&A, CSV and compatible text-based documents, with offline import, duplicate checks and new or existing decks. An invite-only owner beta is deployed.
 
 ![PandaStudy's Sprout companion and de-stress garden with fictional demo data](showcase/pandastudy/garden.jpg)
 
@@ -118,7 +118,7 @@ A fictional test saved and reloaded 10 subjects and 16 meetings. Desktop and emu
 
 An optional Study Coach builds revision plans around classes, work, personal commitments and available study time. Calendar and Agenda support multiple event and subject filters. The mobile-first flashcard interface includes flip animations, swipe or button-based review actions, and deck review scheduling. Students can import structured Q&A from notes or compatible files, check the proposed cards and save them to a deck without a paid AI service.
 
-The 6.2 release candidate passed 77 automated local checks, including emulated phone/tablet/desktop layouts, offline PDF and study recovery, import validation and migration. A separate invite-only hosting candidate passed local access-control checks across 230 static assets. The online deployment and physical-device verification have not yet been completed. Live AI and cloud synchronization remain deferred. No application source or student records are published here.
+The 6.2 release candidate passed 77 automated local checks, including emulated phone/tablet/desktop layouts, offline PDF and study recovery, import validation and migration. A separate invite-only hosting candidate passed local access-control checks across 230 static assets. The owner-only beta was deployed on a free hosting plan, and all 230 live asset checks passed, including anonymous denial, authorized integrity, MIME and security headers. Owner sign-in, expired-session rejection and logout were verified. Physical-device testing and broader invitations remain pending. The private beta URL and access credentials are intentionally omitted. Live AI and cloud synchronization remain deferred. No application source or student records are published here.
 
 **Status:** Local prototype; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Real phone testing and secure cross-device accounts remain future work. Live school synchronization is cancelled for this phase. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 
@@ -162,7 +162,7 @@ The existing layout and interactive jar remain intact. Antigravity implemented t
 
 - **December 2026:** Started organizing my software and engineering portfolio; developed an early Godot game prototype.
 - **December 27–28, 2026:** Built and tested PandaStudy Phases 1–3, 4.1, 4.2 and 4.3, preserving a local development history.
-- **December 29, 2026:** Completed local PandaStudy Phases 5 and 5.1 timetable/calendar milestones; completed local Phase 6–6.2 study and flashcard milestones; prepared a separate private beta candidate.
+- **December 29, 2026:** Completed local PandaStudy Phases 5 and 5.1 timetable/calendar milestones; completed local Phase 6–6.2 study and flashcard milestones; deployed the invite-only owner beta after live access-control checks.
 - **December 28, 2026:** Developed Jarya's dashboard and retro animation in separate versioned tracks, then integrated and tested the visual module.
 - **Next:** Improve study tools and document future projects; publish source code only after separate review.
 

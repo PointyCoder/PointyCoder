@@ -106,7 +106,9 @@ The local scanner reads plotted weekly timetable layouts, proposes one subject p
 
 A fictional test saved and reloaded 10 subjects and 16 meetings. Desktop and emulated mobile layouts, offline persistence and backup/restore passed. Physical camera and device notification testing, live Drive recovery and live AI activation remain outstanding.
 
-[Phase 5 and 5.1 changelog](showcase/pandastudy/phase5/changelog.md)
+![PandaStudy unified calendar with fictional class data](showcase/pandastudy/phase5/01-calendar-month.png)
+
+[Grouped timetable import review](showcase/pandastudy/phase5/02-grouped-timetable-review.png) · [Mobile important-only agenda](showcase/pandastudy/phase5/03-mobile-important-agenda.png) · [Phase 5 and 5.1 changelog](showcase/pandastudy/phase5/changelog.md)
 
 **Status:** Local prototype; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Real phone testing and secure cross-device accounts remain future work. Live school synchronization is cancelled for this phase. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 

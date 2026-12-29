@@ -16,7 +16,7 @@ I enjoy exploring the intersection of engineering, code, design and storytelling
 | Project | Focus | Status |
 | --- | --- | --- |
 | Unholy Trinity: Soul of a Martyr | Game design, gameplay systems, and Godot prototyping | Prototype in development |
-| PandaStudy | Offline-first student planner and animated study companion | Phase 6.3 private owner beta deployed; physical device testing pending |
+| PandaStudy | Offline-first student planner and animated study companion | Phase 6.3.1 private owner beta deployed; physical-device testing pending |
 | Jarya | Local-first savings and budgeting with a retro animated jar | Phase 1.4 local prototype tested |
 | Engineering projects | Practical applications, calculations, and experiments | Planned |
 
@@ -42,6 +42,7 @@ A private, offline-first study planner designed to make academic organization fe
 - **Phase 6.1 — local milestone tested:** Mobile-first flashcard decks, animated review cards, swipe and button controls, and review-again scheduling, with a simplified Study Coach and theme-aware card faces.
 - **Phase 6.2 — local milestone tested:** Reviewable flashcard imports from notes, pasted Q&A, CSV and compatible text-based documents, with offline import, duplicate checks and new or existing decks. An invite-only owner beta is deployed.
 - **Phase 6.3 — private beta deployed:** Browser-local timetable photo and scanned-PDF OCR, offline study exercises, animated flashcard review, easier private sign-in and hosted compatibility checks. No student images are sent to an OCR service.
+- **Phase 6.3.1 — private beta maintenance release:** Automatic editable review after photo scans, improved contrast and file-format handling, app cache repair without deleting study data, PDF import compatibility and clearer iOS notification guidance.
 
 ![PandaStudy's Sprout companion and de-stress garden with fictional demo data](showcase/pandastudy/garden.jpg)
 
@@ -128,6 +129,12 @@ The 6.2 release candidate passed 77 automated local checks, including emulated p
 The private beta now supports timetable-image and scanned-PDF recognition directly on the student’s device. It proposes weekly meetings with subject grouping, location and time, followed by editable confirmation. A subtle rightward transition provides feedback when advancing flashcards; reduced-motion preferences are respected. The hosted app retains offline study tools, notes, calendars, backups and the existing invite-only gate.
 
 The pinned candidate passed 86 local test groups, 57 simulated gated-browser groups plus migration, and synthetic timetable tests. Actual Cloudflare HTTPS was verified: all 239 protected assets rejected anonymous access and matched the authenticated release; the existing owner invite, expiry and logout passed. Desktop and phone-emulated Chrome recovered 16/16 fictional timetable meetings and phone-emulated flashcards, structured import, Study Coach and offline backup/restore passed. Real iPhone Safari and camera capture, native notifications, live Drive synchronization and AI remain unverified or disabled. Prior release and Git backups are preserved. No private beta URL, raw invite, source or student records are published.
+
+### Phase 6.3.1 — Photo-scanner reliability and compatibility
+
+![Automatic timetable draft with 16 fictional class meetings on the deployed beta](showcase/pandastudy/phase631/fictional-scan.jpg)
+
+A real beta report exposed limits that the original test fixtures missed. This maintenance release opens the timetable draft automatically, handles lower contrast and smaller images better, recognizes common mislabelled file formats, and can repair missing or damaged offline assets without erasing local study data. Users still review and confirm every class before saving. The candidate passed local and simulated gated regression tests; the actual hosted update matched all 239 protected assets and blocked anonymous access. Live Chrome desktop and phone-emulated tests passed, including rotated and lower-contrast image import, offline scanning, PDF notes and linked flashcard decks. Official WebKit 27.2 desktop and iPhone-emulated workflow tests also recovered all 16 meetings and correct day/time fields, including offline scans. Some low-resolution or rotated images still misread course or room text; physical iOS/Safari camera capture, actual HEIC decoding and native notification delivery are not yet verified. Live AI and Drive sync remain disabled.
 
 **Status:** Private owner beta; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Physical-device testing and secure cross-device accounts remain future work. Live school synchronization is cancelled for this phase. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 

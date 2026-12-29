@@ -123,9 +123,11 @@ The 6.2 release candidate passed 77 automated local checks, including emulated p
 
 ### Phase 6.3 — Browser-local scanning and hosted compatibility
 
+![Synthetic timetable review on a phone-sized browser, 16 recognized class meetings](showcase/pandastudy/phase63/fictional-scan.jpg)
+
 The private beta now supports timetable-image and scanned-PDF recognition directly on the student’s device. It proposes weekly meetings with subject grouping, location and time, followed by editable confirmation. A subtle rightward transition provides feedback when advancing flashcards; reduced-motion preferences are respected. The hosted app retains offline study tools, notes, calendars, backups and the existing invite-only gate.
 
-The pinned candidate passed 86 local test groups, 57 simulated gated-browser groups plus migration, and synthetic timetable tests. Actual Cloudflare HTTPS was verified: all 239 protected assets rejected anonymous access and matched the authenticated release; the existing owner invite, expiry and logout passed. Desktop and phone-emulated Chrome recovered 16/16 fictional timetable meetings and phone-emulated flashcards/Study Coach passed. Real iPhone Safari and camera capture, native notifications, live Drive synchronization and AI remain unverified or disabled. Prior release and Git backups are preserved. No private beta URL, raw invite, source or student records are published.
+The pinned candidate passed 86 local test groups, 57 simulated gated-browser groups plus migration, and synthetic timetable tests. Actual Cloudflare HTTPS was verified: all 239 protected assets rejected anonymous access and matched the authenticated release; the existing owner invite, expiry and logout passed. Desktop and phone-emulated Chrome recovered 16/16 fictional timetable meetings and phone-emulated flashcards, structured import, Study Coach and offline backup/restore passed. Real iPhone Safari and camera capture, native notifications, live Drive synchronization and AI remain unverified or disabled. Prior release and Git backups are preserved. No private beta URL, raw invite, source or student records are published.
 
 **Status:** Private owner beta; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Physical-device testing and secure cross-device accounts remain future work. Live school synchronization is cancelled for this phase. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 

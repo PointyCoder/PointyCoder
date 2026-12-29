@@ -16,7 +16,7 @@ I enjoy exploring the intersection of engineering, code, design and storytelling
 | Project | Focus | Status |
 | --- | --- | --- |
 | Unholy Trinity: Soul of a Martyr | Game design, gameplay systems, and Godot prototyping | Prototype in development |
-| PandaStudy | Offline-first student planner and animated study companion | Phase 6.2 private owner beta deployed; device testing pending |
+| PandaStudy | Offline-first student planner and animated study companion | Phase 6.3 private owner beta deployed; physical device testing pending |
 | Jarya | Local-first savings and budgeting with a retro animated jar | Phase 1.4 local prototype tested |
 | Engineering projects | Practical applications, calculations, and experiments | Planned |
 
@@ -41,6 +41,7 @@ A private, offline-first study planner designed to make academic organization fe
 - **Phase 6 — local milestone tested:** Optional personalized Study Coach with conflict-free study plans, review priorities, progress tracking, multi-select calendar filters and supported Philippine local holidays.
 - **Phase 6.1 — local milestone tested:** Mobile-first flashcard decks, animated review cards, swipe and button controls, and review-again scheduling, with a simplified Study Coach and theme-aware card faces.
 - **Phase 6.2 — local milestone tested:** Reviewable flashcard imports from notes, pasted Q&A, CSV and compatible text-based documents, with offline import, duplicate checks and new or existing decks. An invite-only owner beta is deployed.
+- **Phase 6.3 — private beta deployed:** Browser-local timetable photo and scanned-PDF OCR, offline study exercises, animated flashcard review, easier private sign-in and hosted compatibility checks. No student images are sent to an OCR service.
 
 ![PandaStudy's Sprout companion and de-stress garden with fictional demo data](showcase/pandastudy/garden.jpg)
 
@@ -120,7 +121,13 @@ An optional Study Coach builds revision plans around classes, work, personal com
 
 The 6.2 release candidate passed 77 automated local checks, including emulated phone/tablet/desktop layouts, offline PDF and study recovery, import validation and migration. A separate invite-only hosting candidate passed local access-control checks across 230 static assets. The owner-only beta was deployed on a free hosting plan, and all 230 live asset checks passed, including anonymous denial, authorized integrity, MIME and security headers. Owner sign-in, expired-session rejection and logout were verified. Physical-device testing and broader invitations remain pending. The private beta URL and access credentials are intentionally omitted. Live AI and cloud synchronization remain deferred. No application source or student records are published here.
 
-**Status:** Local prototype; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Real phone testing and secure cross-device accounts remain future work. Live school synchronization is cancelled for this phase. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
+### Phase 6.3 — Browser-local scanning and hosted compatibility
+
+The private beta now supports timetable-image and scanned-PDF recognition directly on the student’s device. It proposes weekly meetings with subject grouping, location and time, followed by editable confirmation. A subtle rightward transition provides feedback when advancing flashcards; reduced-motion preferences are respected. The hosted app retains offline study tools, notes, calendars, backups and the existing invite-only gate.
+
+The pinned candidate passed 86 local test groups, 57 simulated gated-browser groups plus migration, and synthetic timetable tests. Actual Cloudflare HTTPS was verified: all 239 protected assets rejected anonymous access and matched the authenticated release; the existing owner invite, expiry and logout passed. Desktop and phone-emulated Chrome recovered 16/16 fictional timetable meetings and phone-emulated flashcards/Study Coach passed. Real iPhone Safari and camera capture, native notifications, live Drive synchronization and AI remain unverified or disabled. Prior release and Git backups are preserved. No private beta URL, raw invite, source or student records are published.
+
+**Status:** Private owner beta; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Physical-device testing and secure cross-device accounts remain future work. Live school synchronization is cancelled for this phase. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
 
 ## Featured project: Jarya 🪙
 

@@ -16,13 +16,15 @@ I enjoy exploring the intersection of engineering, code, design and storytelling
 | Project | Focus | Status |
 | --- | --- | --- |
 | Unholy Trinity: Soul of a Martyr | Game design, gameplay systems, and Godot prototyping | Prototype in development |
-| PandaStudy | Offline-first student planner and animated study companion | Phase 6.3.1 private owner beta deployed; physical-device testing pending |
+| PandaStudy | Offline-first student planner and animated study companion | Phase 7.2 public beta; optional Google Drive sync and companion rewards |
 | Jarya | Local-first savings and budgeting with a retro animated jar | Phase 1.4 local prototype tested |
 | Engineering projects | Practical applications, calculations, and experiments | Planned |
 
 ## Featured project: PandaStudy 🐼
 
-A private, offline-first study planner designed to make academic organization feel calmer. Built as an installable web app with a friendly original animated panda companion. Development is AI-assisted, with iterative user testing and local Git history.
+An offline-first study planner designed to make academic organization feel calmer. The public beta can be used without an invite code or account. Built as an installable web app with a friendly original animated panda companion. Development is AI-assisted, with iterative user testing and local Git history.
+
+**[Open PandaStudy — public beta](https://pandastudy-beta.pointysergent.workers.dev/)** · [Phase 7.2 demo](showcase/pandastudy/phase72/demo.mp4) · [Release notes](showcase/pandastudy/phase72/changelog.md)
 
 ![PandaStudy dashboard with fictional demonstration data](showcase/pandastudy/today.jpg)
 
@@ -43,12 +45,15 @@ A private, offline-first study planner designed to make academic organization fe
 - **Phase 6.2 — local milestone tested:** Reviewable flashcard imports from notes, pasted Q&A, CSV and compatible text-based documents, with offline import, duplicate checks and new or existing decks. An invite-only owner beta is deployed.
 - **Phase 6.3 — private beta deployed:** Browser-local timetable photo and scanned-PDF OCR, offline study exercises, animated flashcard review, easier private sign-in and hosted compatibility checks. No student images are sent to an OCR service.
 - **Phase 6.3.1 — private beta maintenance release:** Automatic editable review after photo scans, improved contrast and file-format handling, app cache repair without deleting study data, PDF import compatibility and clearer iOS notification guidance.
+- **Phase 6.4 — Google Drive sync:** Optional student-owned Drive connection, automatic synchronization of study data when connected, and offline recovery controls.
+- **Phase 6.5 — public beta:** Invite codes removed; anyone can use the planner locally or choose to connect a Google account for sync.
+- **Phase 7–7.2 — companion wardrobe and rewards:** Optional, earn-only Panda Coins, subtle reward feedback, Sprout and Pip, unlockable outfits and separate saved outfits, smoother reactions and reduced-motion controls. Routine Drive status moved into Settings.
 
 ![PandaStudy's Sprout companion and de-stress garden with fictional demo data](showcase/pandastudy/garden.jpg)
 
-### 10-second interactive demo
+### Earlier 10-second interactive demo
 
-![Screen demonstration of PandaStudy's current prototype](showcase/pandastudy/demo.gif)
+![Screen demonstration of PandaStudy's earlier prototype](showcase/pandastudy/demo.gif)
 
 [Watch or download the silent MP4](showcase/pandastudy/demo.mp4)
 
@@ -136,7 +141,13 @@ The pinned candidate passed 86 local test groups, 57 simulated gated-browser gro
 
 A real beta report exposed limits that the original test fixtures missed. This maintenance release opens the timetable draft automatically, handles lower contrast and smaller images better, recognizes common mislabelled file formats, and can repair missing or damaged offline assets without erasing local study data. Users still review and confirm every class before saving. The candidate passed local and simulated gated regression tests; the actual hosted update matched all 239 protected assets and blocked anonymous access. Live Chrome desktop and phone-emulated tests passed, including rotated and lower-contrast image import, offline scanning, PDF notes and linked flashcard decks. Official WebKit 27.2 desktop and iPhone-emulated workflow tests also recovered all 16 meetings and correct day/time fields, including offline scans. Some low-resolution or rotated images still misread course or room text; physical iOS/Safari camera capture, actual HEIC decoding and native notification delivery are not yet verified. Live AI and Drive sync remain disabled.
 
-**Status:** Private owner beta; desktop and simulated mobile regression tests, offline functionality and migration checks passed. Physical-device testing and secure cross-device accounts remain future work. Live school synchronization is cancelled for this phase. Screenshots use demonstration data. This is a portfolio showcase only; application source code is not published.
+### Phase 7.2 — Public beta, optional rewards and companions
+
+[Watch the latest silent UI walkthrough](showcase/pandastudy/phase72/demo.mp4) · [Release notes](showcase/pandastudy/phase72/changelog.md)
+
+Reward participation is optional; no real money or purchases are involved. Students earn coins through study progress, can preview or unlock outfits and choose Sprout or Pip, and can turn rewards off without losing their balance. The demo records the archived deployed build in an isolated browser using fictional tasks. Routine sync status is kept in Settings. Google Drive sync is optional and AI tutoring is still deferred.
+
+**Status:** Phase 7.2 public beta deployed December 30, 2026. Local regression tests and deployed anonymous-access and resource checks passed. The user reported that the earlier live Drive sync worked across their devices; repeat physical-device coverage is not claimed. Live school synchronization remains cancelled. All showcase images and recordings use fictional data. This is a portfolio showcase only; application source code is not published.
 
 ## Featured project: Jarya 🪙
 
@@ -180,6 +191,7 @@ The existing layout and interactive jar remain intact. Antigravity implemented t
 - **December 27–28, 2026:** Built and tested PandaStudy Phases 1–3, 4.1, 4.2 and 4.3, preserving a local development history.
 - **December 29, 2026:** Completed local PandaStudy Phases 5 and 5.1 timetable/calendar milestones; completed local Phase 6–6.2 study and flashcard milestones; deployed the invite-only owner beta after live access-control checks.
 - **December 28, 2026:** Developed Jarya's dashboard and retro animation in separate versioned tracks, then integrated and tested the visual module.
+- **December 30, 2026:** Released optional Drive sync, public no-invite access, quieter sync status, Panda Coins and the Phase 7.2 companion wardrobe.
 - **Next:** Improve study tools and document future projects; publish source code only after separate review.
 
 I use AI-assisted tools as learning and development partners, and aim to document my own decisions, testing, and lessons learned honestly.
